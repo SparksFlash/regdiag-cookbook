@@ -1,0 +1,4 @@
+regdiag[statsmodels]
+pandas
+jupyter
+ipykernel
